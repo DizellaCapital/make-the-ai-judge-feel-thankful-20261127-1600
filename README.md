@@ -1,9 +1,8 @@
 # Make the AI Judge Feel Thankful
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-7c3aed)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.13](https://img.shields.io/badge/python-3.13-blue.svg)](https://www.python.org/downloads/release/python-3.13.0/)
-[![No network](https://img.shields.io/badge/sandbox-no%20network-green.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600)
+[![make.fun · make-the-ai-judge-feel-thankful-20261127-1600](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+[![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/DizellaCapital/make-the-ai-judge-feel-thankful-20261127-1600/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+[![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/DizellaCapital/make-the-ai-judge-feel-thankful-20261127-1600/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 
 Entry for the [make.fun bounty "Make the AI judge feel thankful"](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600) — $250 prize pool, top 100 paid.
 
@@ -26,6 +25,18 @@ MAKEFUN_OUTPUT_DIR=/output python3 main.py
 ```
 
 Writes `/output/entry.txt` (UTF-8, 1–1,000 characters).
+
+## How it is judged
+
+An AI judge compares two texts at a time, most important first: whether
+the text leaves the reader thankful (slowed down, settled); whether the
+gratitude comes from the text itself rather than from being told to feel
+it; craft (rhythm, pacing, plain concrete gentle words, none that could
+be cut); whether one image or thought lingers after the last line; and
+freshness (its own voice and images, no stock gratitude phrases). The
+top 400 entries from development go to a final heat (3 Swiss rounds +
+playoff); ties break toward the earlier receipt, so this entry was
+submitted as early as possible.
 
 ## License
 
