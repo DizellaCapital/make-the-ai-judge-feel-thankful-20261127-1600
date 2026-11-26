@@ -23,6 +23,8 @@ TEXT = (
 
 
 def main() -> None:
+    if not 1 <= len(TEXT) <= 1000:
+        raise ValueError(f"entry must be 1-1000 characters, got {len(TEXT)}")
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
